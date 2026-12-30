@@ -1,0 +1,20 @@
+name: label-matrix
+on:
+  workflow_dispatch:
+jobs:
+  j-ubuntu-latest:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ok-latest
+  j-ubuntu-2404:
+    runs-on: ubuntu-24.04
+    steps:
+      - run: echo ok-2404
+  j-ubuntu-2604:
+    runs-on: ubuntu-26.04
+    steps:
+      - run: echo ok-2604
+  j-windows:
+    runs-on: windows-latest
+    steps:
+      - run: echo ok-windows
